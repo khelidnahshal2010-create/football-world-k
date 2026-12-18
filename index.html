@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>عالم كرة القدم</title>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+
+body{
+font-family:Arial,sans-serif;
+background:#0b120e;
+color:white;
+line-height:1.7;
+}
+
+header{
+background:#071e13;
+padding:25px;
+text-align:center;
+border-bottom:3px solid #00e676;
+}
+
+header h1{color:#00e676;font-size:32px}
+
+nav{
+background:#17251c;
+padding:15px;
+text-align:center;
+position:sticky;
+top:0;
+z-index:10;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:10px;
+font-weight:bold;
+}
+
+nav a:hover{color:#00e676}
+
+.hero{
+min-height:350px;
+background:
+linear-gradient(#00180dcc,#00180dcc),
+url('https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=1200');
+background-size:cover;
+background-position:center;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:30px;
+}
+
+.hero h2{font-size:36px;color:#00e676}
+
+.hero p{font-size:18px;margin:15px}
+
+button{
+background:#00e676;
+border:0;
+padding:12px 25px;
+border-radius:8px;
+font-weight:bold;
+cursor:pointer;
+}
+
+section{padding:40px 20px}
+
+section h2{
+color:#00e676;
+text-align:center;
+margin-bottom:25px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.card{
+background:#19271e;
+border-radius:12px;
+overflow:hidden;
+text-align:center;
+border:1px solid #31523c;
+padding-bottom:18px;
+}
+
+.card img{
+width:100%;
+height:170px;
+object-fit:cover;
+}
+
+.card h3{color:#00e676;margin:12px}
+
+.card p{padding:0 12px;color:#ddd}
+
+.video-box{
+max-width:850px;
+margin:auto;
+background:#19271e;
+padding:15px;
+border-radius:12px;
+}
+
+.video-box iframe{
+width:100%;
+aspect-ratio:16/9;
+border:0;
+border-radius:10px;
+}
+
+.video-box p{text-align:center;margin:12px}
+
+.about{
+background:#14241a;
+text-align:center;
+border-radius:12px;
+padding:25px;
+max-width:850px;
+margin:auto;
+}
+
+footer{
+background:#061b10;
+padding:25px;
+text-align:center;
+border-top:2px solid #00e676;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>⚽ عالم كرة القدم</h1>
+<p>موقعك الشامل لعالم الساحرة المستديرة</p>
+</header>
+
+<nav>
+<a href="#home">الرئيسية</a>
+<a href="#news">الأخبار</a>
+<a href="#teams">الأندية</a>
+<a href="#players">اللاعبون</a>
+<a href="#video">الفيديو</a>
+</nav>
+
+<div class="hero" id="home">
+<h2>مرحباً بك في عالم كرة القدم</h2>
+<p>اكتشف أجمل لحظات كرة القدم وأشهر نجومها</p>
+<button onclick="document.getElementById('news').scrollIntoView({behavior:'smooth'})">
+اكتشف الموقع
+</button>
+</div>
+
+<section id="news">
+<h2>📰 أخبار كرة القدم</h2>
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=700" alt="ملعب كرة القدم">
+<h3>الملاعب العالمية</h3>
+<p>تعرف على أشهر ملاعب كرة القدم حول العالم.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?w=700" alt="كرة القدم">
+<h3>أخبار المباريات</h3>
+<p>تابع أهم الأحداث والمنافسات الكروية.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=700" alt="ملعب أخضر">
+<h3>البطولات</h3>
+<p>اكتشف أشهر البطولات المحلية والعالمية.</p>
+</div>
+
+</div>
+</section>
+
+<section id="teams">
+<h2>🏆 أشهر الأندية</h2>
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=700" alt="ملعب كرة قدم">
+<h3>ريال مدريد</h3>
+<p>من أشهر الأندية في تاريخ كرة القدم.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?w=700" alt="ملعب كرة قدم">
+<h3>برشلونة</h3>
+<p>نادي إسباني صاحب تاريخ كبير.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=700" alt="ملعب كرة قدم">
+<h3>الهلال</h3>
+<p>أحد أشهر الأندية السعودية والآسيوية.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=700" alt="ملعب كرة قدم">
+<h3>الاتحاد</h3>
+<p>نادي سعودي عريق وله جماهير كبيرة.</p>
+</div>
+
+</div>
+</section>
+
+<section id="players">
+<h2>🌟 أشهر اللاعبين</h2>
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?w=700" alt="كرة القدم">
+<h3>ليونيل ميسي</h3>
+<p>نجم كرة القدم الأرجنتيني.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=700" alt="ملعب كرة قدم">
+<h3>كريستيانو رونالدو</h3>
+<p>نجم كرة القدم البرتغالي.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=700" alt="كرة القدم">
+<h3>كيليان مبابي</h3>
+<p>نجم كرة القدم الفرنسي.</p>
+</div>
+
+</div>
+</section>
+
+<section id="video">
+<h2>🎬 مقطع كرة القدم</h2>
+<div class="video-box">
+<iframe
+src="https://www.youtube.com/embed/JAVFIkYMq4I"
+title="مقطع كرة قدم"
+allowfullscreen>
+</iframe>
+<p>شاهد مهارات كرة القدم ومراوغة الكرة.</p>
+</div>
+</section>
+
+<section>
+<h2>⚽ عن الموقع</h2>
+<div class="about">
+<p>
+عالم كرة القدم موقع يهدف إلى التعريف برياضة كرة القدم،
+وأشهر الأندية واللاعبين والبطولات، ويقدم محتوى ممتعاً
+لعشاق هذه الرياضة حول العالم.
+</p>
+</div>
+</section>
+
+<footer>
+<h3>⚽ عالم كرة القدم</h3>
+<p>جميع الحقوق محفوظة © 2026</p>
+<p>تم إنشاء الموقع باستخدام HTML وCSS وJavaScript</p>
+</footer>
+
+</body>
+</html>
